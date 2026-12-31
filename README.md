@@ -120,7 +120,6 @@ Observers are only scrambled numbers, and the secret behind them was deleted. No
 3. *Technical:* the rest of the world stops in 2025 and uses the centre of each cell.
 4. *Added later:* the second check, the outing test and the 20 other draws.
 
-An AI (Claude) helped with the analysis and the checks.
 
 ## Cite and reuse
 
