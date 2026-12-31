@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "On hot days, do animals change their hours, or only the people who photograph them?"
+message: "If you use this work, please cite this repository, iNaturalist and GBIF (10.15468/dl.kbnnz3)."
+type: software
+authors:
+  - alias: Lizzy
+repository-code: "https://github.com/liss-zy00/heat-and-animal-photos"
+license: MIT
+date-released: 2026-12-31

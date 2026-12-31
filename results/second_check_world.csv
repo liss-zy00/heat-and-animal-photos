@@ -1,0 +1,15 @@
+comparison,group,odds_ratio,lo,hi
+same place and month,reptiles,0.779,0.733,0.859
+same place and month,butterflies,0.779,0.75,0.802
+same place and month,bees,0.798,0.743,0.848
+same place and month,dragonflies,0.809,0.743,0.871
+same place and month,birds,1.007,0.977,1.036
+same place and month,mammals,1.011,0.957,1.054
+same place and month,fungi_galls,1.024,0.945,1.079
+"same person, place and month",reptiles,0.818,0.75,0.918
+"same person, place and month",butterflies,0.78,0.738,0.819
+"same person, place and month",bees,0.823,0.771,0.867
+"same person, place and month",dragonflies,0.8,0.73,0.865
+"same person, place and month",birds,0.997,0.97,1.024
+"same person, place and month",mammals,1.013,0.958,1.073
+"same person, place and month",fungi_galls,1.042,0.953,1.109
