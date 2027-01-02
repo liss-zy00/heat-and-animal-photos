@@ -64,6 +64,20 @@ Another program, written separately, uses the whole world, one weather source an
 
 **The outing test was designed after we saw the result**, so it is only a hint. It compares animal and plant photos of one person on one day. It uses the same downloaded photos as the main test, so it cannot find an error in the download.
 
+### Third check: cameras instead of people (added 2 January 2027)
+
+Five [Insect Detect camera traps](https://doi.org/10.5281/zenodo.10171524) in Germany recorded a small coloured platform at the same fixed hours every day, from 16 May to 18 September 2023. No person chose the hour. We used 321 dry camera days and compared hotter and cooler days of the same camera and month.
+
+| Bees, hoverflies and other flies seen per hour of recording | 8:00 | 10:00 | 16:00 | 18:00 | 19:00 |
+|---|---|---|---|---|---|
+| Cool days (more than 2.5 °C below normal) | 9.6 | 18.5 | **17.6** | 6.4 | 3.3 |
+| Days near normal | 8.6 | 21.9 | 7.2 | 3.6 | 2.8 |
+| Hot days (more than 2.5 °C above normal) | 8.2 | 15.8 | **4.1** | 5.0 | 5.2 |
+
+For each 5 °C of extra heat, visits of all insects at 16:00 fell by 47 % [32, 61] against the morning. Four of the five cameras show the fall. In 200 draws with the temperatures shuffled, none reached it.
+
+**By the rule we wrote first, this does not confirm the bees.** The rule asked for bees or hoverflies alone, and both are too few: bees −30 % [−61, +14], hoverflies −49 % [−84, −1], which does not survive the correction for three groups. The clear result comes from the other flies (−55 % [−70, −32]), which were not in the photo study. Pieces of dirt taken for insects, our control, also fell, by 33 % [−65, +10], so part of the fall may come from the camera. The platform in the sun may also get much hotter than a flower. The cameras did not record from 12:00 to 15:00 on most days. Code: [`code/third_check_cameras.py`](code/third_check_cameras.py).
+
 ## Find what you need
 
 | You want | Go to |
